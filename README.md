@@ -90,7 +90,7 @@ Deadline : Diinformasikan oleh instruktur saat briefing GC. Keterlambatan pengum
 Informasi yang tidak dicantumkan pada file ini harap dipastikan/ditanyakan kembali kepada instruktur. Kesalahan asumsi dari peserta mungkin akan menyebabkan kesalahan pemahaman requirement dan mengakibatkan pengurangan nilai.
 
 ### Deployment Notes
-- Deployed url: Coming Soon
+- Deployed url: https://p2-gc01-komacato-production.up.railway.app
 
 
 #### Graded Challenge 1 - P2
