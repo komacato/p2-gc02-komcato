@@ -90,4 +90,56 @@ Deadline : Diinformasikan oleh instruktur saat briefing GC. Keterlambatan pengum
 Informasi yang tidak dicantumkan pada file ini harap dipastikan/ditanyakan kembali kepada instruktur. Kesalahan asumsi dari peserta mungkin akan menyebabkan kesalahan pemahaman requirement dan mengakibatkan pengurangan nilai.
 
 ### Deployment Notes
-- Deployed url: _________ (isi dengan url hasil deployment anda)
+- Deployed url: Coming Soon
+
+
+#### Graded Challenge 1 - P2
+REST API sederhana menggunakan Golang, Echo Framework, dan MySQL untuk CRUD data employee.
+
+#### Tech Stack
+- Golang
+- Echo Framework
+- MySQL
+- DBeaver
+- Postman
+
+#### Run Project
+go run main.go
+
+Server running on:
+  http://localhost:8080
+
+#### API Endpoint
+- POST /employees
+  Create new employee
+    Request Body:
+
+    JSON
+    {
+      "name": "komara"
+      "email": "komara@gmail.com"
+      "phone": "08123456789"
+    }
+
+- GET /employees
+  Get all employee
+
+- GET /employees/:id
+  Get employee by ID
+
+- PUT /employees/
+  Update employee
+    Request Body:
+
+    JSON
+    {
+      "name": "komara update"
+      "email": "komaraupdate@gmail.com"
+      "phone": "08999999"
+    }
+
+- DELETE /employees/
+  Delete employee
+
+#### OpenApi
+docs/openapi.yaml
